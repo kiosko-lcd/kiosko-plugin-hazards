@@ -9,7 +9,7 @@ import { PRESETS, chosenFeeds } from './feeds.ts';
 import { KINDS } from './model.ts';
 import { alertsOf, type HazardsData } from './view.ts';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.2';
 export const AGENT = `kiosko-plugin-hazards/${VERSION} (+https://github.com/kiosko-lcd/kiosko-plugin-hazards)`;
 
 type L6 = { en: string; es: string; de: string; 'zh-Hant': string; 'zh-Hans': string; ja: string };
