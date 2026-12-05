@@ -10,7 +10,7 @@
     "zh-Hans": "灾害预警",
     "ja": "災害情報"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": {
     "en": "Official warnings published by NWS, tsunami.gov, CWA, AEMET, Meteoalarm and GDACS, on your panels. Informational: they may arrive minutes late; not a substitute for official alerts.",
     "es": "Avisos oficiales publicados por NWS, tsunami.gov, la CWA, AEMET, Meteoalarm y GDACS, en tus paneles. Informativo: pueden llegar minutos después; no sustituye a los avisos oficiales.",
