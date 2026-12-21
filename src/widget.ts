@@ -150,7 +150,10 @@ function paint(g: Graphics, ctx: Ctx): void {
     const main = { size: plan.textSize, family: theme.fonts.sansBold, color: on ? c.ink : c.inkDim };
     if (detailed) {
       const base = row.y + plan.rowH * 0.12 + plan.textSize;
-      kit.drawTracked(g, kit.truncate(g, title, tw, main), tx, base, main);
+      // A long official title ("Aviso de lluvias de nivel naranja. Litoral sur…") a bit smaller
+      // rather than cut before its level; cut only past four fifths.
+      const fit = { ...main, size: kit.fitSize(g, title, tw, main, Math.round(plan.textSize * 0.8)) };
+      kit.drawTracked(g, kit.truncate(g, title, tw, fit), tx, base, fit);
       const sub = { size: plan.detailSize, family: theme.fonts.sans, color: on ? c.inkDim : c.inkFaint };
       kit.drawTracked(g, kit.truncate(g, meta, tw, sub), tx, base + plan.detailSize * 1.35, sub);
     } else {
